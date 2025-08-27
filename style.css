@@ -1,0 +1,18 @@
+div {
+  color: purple;
+  background-color: yellow;
+}
+div {
+  background-color: green;
+}
+#first {
+  font-size: 32px;
+  background-color: lightgrey;
+}
+.group1 {
+  background-color: hotpink;
+}
+#firstword {
+  font-size: 40px;
+  font-style: italic;
+}
